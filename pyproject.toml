@@ -1,5 +1,5 @@
 [project]
-name = "first-agentic-csa"
+name = "iflow-mcp_ramalamadingdong-first-agentic-csa"
 version = "0.6.0"
 description = "Plugin-based FRC documentation agent as an MCP server for WPILib and vendor libraries"
 readme = "README.md"
@@ -32,8 +32,7 @@ dev = [
 ]
 
 [project.scripts]
-first-agentic-csa = "wpilib_mcp.server:main"
-first_agentic_csa = "wpilib_mcp.server:main"
+iflow-mcp_ramalamadingdong-first-agentic-csa = "wpilib_mcp.server:main"
 
 [build-system]
 requires = ["hatchling"]
@@ -45,4 +44,3 @@ packages = ["src/wpilib_mcp"]
 [tool.pytest.ini_options]
 asyncio_mode = "auto"
 testpaths = ["tests"]
-
